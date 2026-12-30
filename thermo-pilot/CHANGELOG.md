@@ -1,0 +1,9 @@
+# 更新日志
+
+## 1.2.0
+
+- 首发 Home Assistant Add-on（支持 `amd64` / `aarch64` 双架构）。
+- 支持 HA 侧边栏 Ingress 相对路径与默认免重复登录（`ingress_auto_auth`）。
+- 支持 Supervisor 自动连接当前 HA（免填地址与长期访问令牌，Token 不落盘）。
+- 支持 MQTT 用户名/密码认证及首次启动自动发现本机 Mosquitto 服务。
+- 扩充 MQTT Discovery 实体：新增供水温度、回水温度、燃烧调制比例、瞬时功率、水压、今日采暖估气/估费、火焰/水泵/生活热水状态及「快捷模式」`select` 控制实体。

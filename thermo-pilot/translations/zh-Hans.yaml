@@ -1,0 +1,6 @@
+configuration:
+  ingress_auto_auth:
+    name: 侧边栏免重复登录
+    description: 开启后，从 Home Assistant 侧边栏（Ingress）进入 ThermoPilot 时直接信任 HA 登录态，无需再次输入管理密码；独立映射的 8095 端口仍受密码保护。
+network:
+  8095/tcp: 可选直连端口（留空仅通过 HA 侧边栏访问；打开后可用于独立访问或配合 HTTPS 开启 PWA 锁屏推送）

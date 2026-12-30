@@ -1,0 +1,27 @@
+name: "ThermoPilot"
+version: "1.2.0"
+slug: "thermo_pilot"
+description: "第三方全本地化燃气壁挂炉与水地暖智能控制引擎（支持 eBUS 与威能官方网关 HA 模式）"
+url: "https://wiki-thermo.leosgo.com"
+arch:
+  - amd64
+  - aarch64
+image: "ghcr.io/myleo1/thermo-pilot"
+startup: services
+boot: auto
+init: false
+ingress: true
+ingress_port: 8095
+panel_icon: "mdi:heating-coil"
+panel_title: "ThermoPilot"
+homeassistant_api: true
+services:
+  - "mqtt:want"
+ports:
+  8095/tcp: null
+ports_description:
+  8095/tcp: "可选：直连 Web 看板端口（用于独立访问或配合 HTTPS 开启 PWA 锁屏推送；仅走 HA 侧边栏可留空）"
+options:
+  ingress_auto_auth: true
+schema:
+  ingress_auto_auth: bool

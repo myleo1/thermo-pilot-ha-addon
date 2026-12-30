@@ -1,0 +1,6 @@
+configuration:
+  ingress_auto_auth:
+    name: Ingress auto authentication
+    description: Trust Home Assistant authentication when accessing ThermoPilot through the HA sidebar (Ingress). Direct access on port 8095 still requires the web password if configured.
+network:
+  8095/tcp: Optional direct web port (leave empty for sidebar-only access, or expose for standalone / HTTPS PWA push access).
