@@ -1,5 +1,5 @@
 name: "ThermoPilot"
-version: "1.3.1"
+version: "1.3.2"
 slug: "thermo_pilot"
 description: "第三方全本地化燃气壁挂炉与水地暖智能控制引擎（支持 eBUS 与威能官方网关 HA 模式）"
 url: "https://wiki-thermo.leosgo.com"
