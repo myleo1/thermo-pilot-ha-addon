@@ -1,5 +1,10 @@
 # 更新日志
 
+## 1.2.2
+
+- 修复威能官方网关（`ha_vaillant`）一键自动匹配漏配回水温度的问题，补齐真实英文实体后缀 `*_return_flow_temperature`。
+- 自动匹配升级为同设备前缀精确匹配优先并排除后缀冲突（`flow_temp` 排除 `*_return_flow_temperature`，`fault` 排除 `*_gateway_fault_list_1`），并为 `ebus_status` 补充 `binary_sensor.*_ebus_status` 兜底。
+
 ## 1.2.1
 
 - 修复威能官方网关（`ha_vaillant`）与 `eBUS` `Currenterror` 收到 `65535` / `0xFFFF` / 全 `F` 空故障槽占位值时每 30 分钟误报「锅炉故障」的问题，真实故障码仍正常告警。
